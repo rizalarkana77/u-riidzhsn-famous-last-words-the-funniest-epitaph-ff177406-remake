@@ -6,6 +6,8 @@ function epitaph(): string {
   return "He went back to check the stove was off. It was. He was not.";
 }
 
+// Gate rules for this bounty: UTF-8 text, 1 to 150 characters, not only
+// white space, written as a single line with no trailing newline.
 function problemsWith(line: string): string[] {
   const problems: string[] = [];
   if (line.length === 0) problems.push("line is empty");
